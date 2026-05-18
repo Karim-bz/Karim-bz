@@ -1,4 +1,3 @@
-```md
 <h1 align="center">Hi 👋, I'm Karim Bouzid</h1>
 <h3 align="center">Full Stack & Flutter Developer from Tunisia 🇹🇳</h3>
 
@@ -82,7 +81,7 @@ Building performant mobile apps using:
 - Clean Architecture
 - State Management
 - REST APIs
-- Authentication & Refresh Tokens
+- Authentication
 - Firebase & Supabase
 
 ---
@@ -92,7 +91,6 @@ Building performant mobile apps using:
 - Build scalable SaaS products
 - Contribute more to Open Source
 - Improve UI/UX skills
-- Launch personal tech business
 
 ---
 
@@ -107,7 +105,7 @@ Building performant mobile apps using:
     <img src="https://skillicons.dev/icons?i=github" />
   </a>
 
-  <a href="https://www.linkedin.com/">
+  <a href="[https://www.linkedin.com/](https://www.linkedin.com/in/karimbouzid/)">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
 </p>
@@ -117,4 +115,3 @@ Building performant mobile apps using:
 <h3 align="center">
   🚀 “Code. Learn. Build. Repeat.”
 </h3>
-```
