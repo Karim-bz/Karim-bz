@@ -1,117 +1,74 @@
 <h1 align="center">Hi 👋, I'm Karim Bouzid</h1>
-<h3 align="center">Full Stack & Flutter Developer from Tunisia 🇹🇳</h3>
+<h3 align="center">Mobile Developer (Flutter & React Native) · Freelance · Tunisia 🇹🇳</h3>
 
 <p align="center">
-  <a href="https://github.com/Karim-bz">
-    <img src="https://komarev.com/ghpvc/?username=Karim-bz&label=Profile%20views&color=0e75b6&style=flat" alt="Karim-bz" />
-  </a>
+  Building cross-platform apps from UI to deployment, under
+  <a href="https://creativedms.pro/">Creative DMS</a>.
 </p>
 
 ---
 
 ## 🚀 About Me
 
-💻 Passionate self-taught Full Stack Developer focused on building modern web and mobile applications.
+I build mobile and web products for clients and my own projects: clean UIs,
+solid architecture, and backends that scale.
 
-📱 Specialized in Flutter development and scalable backend systems.
-
-🛠️ I enjoy transforming ideas into real products — from UI design to deployment.
-
-🌱 Currently improving my skills in:
-- Clean Architecture
-- Scalable Flutter Apps
-- Backend Engineering
-- System Design
-
-⚡ Fun fact:
-> *"First solve the problem, then write the code."*
+- 📱 Day to day: **Flutter** and **React Native (Expo)**
+- ⚙️ Backend: **Node.js/Express**, **PHP**, **Firebase**, **Supabase**
+- 🌱 Currently deepening: Clean Architecture, scalable app structure, system design
+- 📬 **Open to:** freelance projects / remote Mobile developer roles
 
 ---
 
 ## 🧠 Tech Stack
 
-### 📱 Mobile Development
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio" />
-</p>
+**Mobile**
+<p><img src="https://skillicons.dev/icons?i=flutter,dart,react,kotlin,java" /></p>
 
-### 🌐 Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=angular,react,html,css,js,ts" />
-</p>
+**Web & Backend**
+<p><img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,php,mysql,mongodb" /></p>
 
-### ⚙️ Backend & Database
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,supabase,mysql" />
-</p>
+**Cloud & Tools**
+<p><img src="https://skillicons.dev/icons?i=firebase,supabase,git,github,vscode,postman,figma" /></p>
 
-### 🛠️ Tools & Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker" />
-</p>
+---
+
+## 📦 Featured Work
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🍔 **Food Delivery Platform** | Full delivery ecosystem: client app, restaurant dashboard, driver app and dispatch/statistics dashboard | Flutter · Firebase |
+| 🌱 **Royal Plants** | Order-taking app for sales reps selling plants and seeds to farmers: inventory, orders, role-based access (sales, farmer, admin) and offline drafts that sync on reconnect | React Native · Expo |
+| 🌾 **El Bourak** | Agricultural supply chain app for farmers and field teams: onboarding, seed transfers, real-time messaging, PDF/Excel exports and fast lists of 1,000+ records | React Native · Redux Toolkit · Pusher |
+| 🚗 **GPS Auto 24** | Real-time car tracking: GPS devices installed in vehicles send their position to a server, and owners follow their cars live on a map | Flutter, Traccar server  |
+
+👉 More on my [portfolio](https://bouzidkarim.com)
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Karim-bz&show_icons=true&theme=tokyonight" height="180em"/>
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karim-bz&layout=compact&theme=tokyonight" height="180em"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Karim-bz&show_icons=true&theme=tokyonight" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karim-bz&layout=compact&theme=tokyonight" height="180"/>
 </p>
-
----
-
-## 🚀 Featured Projects
-
-### 🍔 Food Delivery Platform
-A complete delivery ecosystem developed with friends:
-- Client mobile app
-- Restaurant dashboard
-- Delivery driver app
-- Dispatch & statistics dashboard
-
-### 🛒 E-Commerce & Quote Systems
-- WooCommerce integrations
-- Custom quote request workflows
-- Elementor-based landing pages
-
-### 📱 Flutter Applications
-Building performant mobile apps using:
-- Clean Architecture
-- State Management
-- REST APIs
-- Authentication
-- Firebase & Supabase
 
 ---
 
 ## 🎯 Current Goals
 
-- Build scalable SaaS products
-- Contribute more to Open Source
-- Improve UI/UX skills
+- Ship a scalable SaaS product
+- Publish a reusable Flutter/React Native package <!-- or a specific goal -->
+- Level up UI/UX through more design-to-code work
 
 ---
 
-## 📫 Connect With Me
+## 📫 Connect
 
-<p align="left">
-  <a href="mailto:kaarimbouzid@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-
-  <a href="https://github.com/Karim-bz">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-
-  <a href="[https://www.linkedin.com/](https://www.linkedin.com/in/karimbouzid/)">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
+<p>
+  <a href="mailto:kaarimbouzid@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
+  <a href="https://github.com/Karim-bz"><img src="https://skillicons.dev/icons?i=github" /></a>
+  <a href="https://www.linkedin.com/in/karimbouzid/"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
 </p>
 
----
-
-<h3 align="center">
-  🚀 “Code. Learn. Build. Repeat.”
-</h3>
+<h3 align="center">“Code. Learn. Build. Repeat.”</h3>
